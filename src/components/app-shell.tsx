@@ -23,7 +23,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             />
             <span className="hidden min-w-0 flex-col leading-tight md:flex">
               <span className="font-display text-lg font-semibold tracking-wide text-fg">
-                Material Transfer
+                Material <span className="text-yellow-400">Transfer</span>
               </span>
               <span className="text-[11px] uppercase tracking-[0.16em] text-muted">
                 Inventory · Bill of Lading
